@@ -17,4 +17,3 @@ This repo is for tracking bugs, stability issues, tech debt, and feature request
 
 ## Useful links
 - App: https://app.navgame.net
-- API: https://api.navgame.net
